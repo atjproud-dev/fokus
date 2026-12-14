@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Checklist FOKUS - Beyond Strategic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #111315;
+    --soft: #3B4048;
+    --muted: #6B7280;
+    --accent: #FF7A03;
+    --rule: #111315;
+    --hair: rgba(17, 19, 21, 0.28);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #fff; }
+  body {
+    width: 210mm; height: 297mm;
+    padding: 13mm 14mm 11mm;
+    color: var(--ink);
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 9.6pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+  .sans { font-family: "Outfit", system-ui, sans-serif; }
+
+  header.sheet-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    border-bottom: 2px solid var(--rule); padding-bottom: 5mm;
+  }
+  .brand { display: flex; align-items: center; gap: 2.4mm; }
+  .brand .mark {
+    width: 4.6mm; height: 4.6mm; background: var(--accent);
+    box-shadow: inset 0 0 0 1.1mm #fff;
+  }
+  .brand span {
+    font-family: "JetBrains Mono", monospace; font-size: 8.2pt; font-weight: 600;
+    letter-spacing: .18em;
+  }
+  .brand small { display: block; font-size: 6.6pt; letter-spacing: .14em; color: var(--muted); font-weight: 400; margin-top: .8mm; }
+  .kicker { text-align: right; font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .16em; color: var(--muted); }
+  .kicker b { display: block; color: var(--ink); font-size: 8.2pt; letter-spacing: .12em; }
+
+  .title-block { padding: 5mm 0 4mm; }
+  .title-block h1 {
+    font-family: "Outfit", sans-serif; font-weight: 800;
+    font-size: 27pt; line-height: 1.02; letter-spacing: -0.028em;
+  }
+  .title-block h1 em { font-style: normal; color: var(--accent); }
+  .title-block p { margin-top: 2.4mm; font-size: 10pt; color: var(--soft); max-width: 150mm; }
+
+  ol.steps { list-style: none; counter-reset: s; }
+  ol.steps > li {
+    counter-increment: s; position: relative;
+    padding: 2.9mm 0 2.7mm 12mm;
+    border-top: 1px solid var(--hair);
+    break-inside: avoid;
+  }
+  ol.steps > li:last-child { border-bottom: 1px solid var(--hair); }
+  ol.steps > li::before {
+    content: counter(s, decimal-leading-zero);
+    position: absolute; left: 0; top: 2.9mm;
+    font-family: "JetBrains Mono", monospace; font-size: 8pt; font-weight: 600;
+    color: var(--accent); letter-spacing: .06em;
+  }
+  .step-head {
+    display: flex; align-items: baseline; gap: 3mm; justify-content: space-between;
+  }
+  .step-head h2 {
+    font-family: "Outfit", sans-serif; font-size: 10.6pt; font-weight: 700;
+    letter-spacing: -0.01em; line-height: 1.25;
+  }
+  .step-head .hint {
+    font-family: "JetBrains Mono", monospace; font-size: 6.8pt; letter-spacing: .1em;
+    color: var(--muted); white-space: nowrap; text-transform: uppercase;
+  }
+  .step-body { margin-top: 1.6mm; color: var(--soft); font-size: 8.6pt; }
+  .step-body b { color: var(--ink); font-weight: 600; }
+
+  /* fields */
+  .lines { margin-top: 2.2mm; display: grid; gap: 0; }
+  .line {
+    display: flex; align-items: flex-end; gap: 2.4mm;
+    border-bottom: 0.4mm dotted #C9CDD3;
+    height: 5.7mm;
+  }
+  .line:last-child { border-bottom-color: var(--hair); }
+  .line .n {
+    font-family: "JetBrains Mono", monospace; font-size: 6.8pt; color: var(--muted);
+    width: 4.5mm; flex: none;
+  }
+  .grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+
+  .fields-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 2.4mm; }  .fokus-line { margin-top: 2.4mm; }
+  .fokus-line .lab {
+    display: block; font-family: "JetBrains Mono", monospace; font-size: 6.4pt;
+    letter-spacing: .1em; color: var(--muted); text-transform: uppercase;
+  }
+  .fokus-line .val { display: block; height: 7mm; border-bottom: 0.4mm dotted #C9CDD3; }
+
+  .field { border: 1px solid var(--hair); padding: 2mm 2.4mm 2.2mm; }
+  .field .lab {
+    font-family: "JetBrains Mono", monospace; font-size: 6.4pt; letter-spacing: .1em;
+    color: var(--muted); text-transform: uppercase; display: block;
+  }
+  .field .val { display: block; height: 5.4mm; border-bottom: 0.4mm dotted #C9CDD3; }
+
+  table.tbl { width: 100%; border-collapse: collapse; margin-top: 2.2mm; }
+  table.tbl th {
+    font-family: "JetBrains Mono", monospace; font-size: 6.4pt; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--muted); text-align: left;
+    font-weight: 500; padding: 0 2mm 1.4mm 0; border-bottom: 0.5pt solid var(--hair);
+  }
+  table.tbl td { height: 6.2mm; border-bottom: 0.4mm dotted #C9CDD3; }
+  table.tbl th:first-child, table.tbl td:first-child { width: 44%; }
+
+  .help {
+    margin-top: 4mm; display: grid; grid-template-columns: 1fr 62mm; gap: 8mm;
+    border-top: 2px solid var(--rule); padding-top: 3.4mm;
+  }
+  .help h3 {
+    font-family: "Outfit", sans-serif; font-size: 9.4pt; font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .help p { margin-top: 1.4mm; font-size: 8.4pt; color: var(--soft); }
+  .help p b { color: var(--ink); font-weight: 600; }
+  .help aside {
+    border-left: 2.4mm solid var(--accent); padding-left: 4mm;
+  }
+  .help aside .mono { font-size: 6.6pt; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+  .help aside p { font-size: 8.2pt; margin-top: 1.2mm; }
+
+  footer.sheet-foot {
+    margin-top: 3mm; display: flex; align-items: center; justify-content: space-between;
+    font-family: "JetBrains Mono", monospace; font-size: 6.8pt; letter-spacing: .1em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  footer.sheet-foot b { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header class="sheet-head">
+  <div class="brand">
+    <span class="mark"></span>
+    <span>BEYOND STRATEGIC
+      <small>STRATEGIC THINKING UNTUK YANG SUDAH SIBUK</small>
+    </span>
+  </div>
+  <div class="kicker">
+    <b>CHECKLIST FOKUS</b>
+    10 MENIT &middot; 1 HALAMAN
+  </div>
+</header>
+
+<div class="title-block">
+  <h1>Satu fokus, <em>delapan ditolak.</em></h1>
+  <p>Isi dengan pulpen, bukan di kepala. Kerjakan sekali sebelum rapat Senin, lalu cek ulang tiap Jumat.</p>
+</div>
+
+<ol class="steps">
+  <li>
+    <div class="step-head">
+      <h2>Tulis apa yang benar-benar kamu kerjakan, 7 hari terakhir.</h2>
+      <span class="hint">Catatan, bukan rencana</span>
+    </div>
+    <p class="step-body">Kalau daftarnya lebih dari sembilan, itu bukan kelebihan semangat. <b>Itu belum ada pilihan.</b></p>
+    <div class="grid-two">
+      <div class="lines">
+        <div class="line"><span class="n">1</span></div>
+        <div class="line"><span class="n">2</span></div>
+        <div class="line"><span class="n">3</span></div>
+        <div class="line"><span class="n">4</span></div>
+        <div class="line"><span class="n">5</span></div>
+      </div>
+      <div class="lines">
+        <div class="line"><span class="n">6</span></div>
+        <div class="line"><span class="n">7</span></div>
+        <div class="line"><span class="n">8</span></div>
+        <div class="line"><span class="n">9</span></div>
+        <div class="line"><span class="n">+</span></div>
+      </div>
+    </div>
+  </li>
+
+  <li>
+    <div class="step-head">
+      <h2>Pilih satu yang bikin minggu ini dianggap berhasil.</h2>
+      <span class="hint">Satu, bukan tiga</span>
+    </div>
+    <p class="step-body">Ukurannya sederhana: kalau cuma ini yang selesai dan sisanya berantakan, minggu ini tetap menang.</p>
+    <div class="field" style="margin-top:2.4mm">
+      <span class="lab">Satu penentu menang minggu ini</span>
+      <span class="val"></span>
+    </div>
+  </li>
+
+  <li>
+    <div class="step-head">
+      <h2>Beri fokus itu satu ukuran keberhasilan.</h2>
+      <span class="hint">Bukan daftar keinginan</span>
+    </div>
+    <p class="step-body">Kalau ukurannya tiga, itu bukan fokus. Pilih satu dari tiga bentuk di bawah.</p>
+    <div class="fields-3">
+      <div class="field"><span class="lab">Satu angka</span><span class="val"></span></div>
+      <div class="field"><span class="lab">Satu tanggal</span><span class="val"></span></div>
+      <div class="field"><span class="lab">Satu nama penerima</span><span class="val"></span></div>
+    </div>
+  </li>
+
+  <li>
+    <div class="step-head">
+      <h2>Untuk delapan sisanya, tulis siapa yang kena.</h2>
+      <span class="hint">Kabari minggu ini</span>
+    </div>
+    <p class="step-body">Menolak tanpa memberi tahu bukan menolak, itu menghilang. <b>Menolak itu keputusan; menghilang itu kecelakaan.</b></p>
+    <table class="tbl">
+      <thead>
+        <tr><th>Yang ditunda</th><th>Orang yang harus tahu</th><th>Kapan dikabari</th></tr>
+      </thead>
+      <tbody>
+        <tr><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </li>
+
+  <li>
+    <div class="step-head">
+      <h2>Cek Jumat: apa yang diam-diam kamu ambil balik?</h2>
+      <span class="hint">Fokus bocor lewat pintu belakang</span>
+    </div>
+    <p class="step-body">Bocornya jarang karena keputusan besar. Bocornya karena satu-dua &ldquo;sekali ini saja&rdquo;.</p>
+    <div class="lines" style="margin-top:2.2mm">
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+  </li>
+</ol>
+
+<div class="help">
+  <div>
+    <h3>Kalau macet di langkah 2</h3>
+    <p>Masalahnya biasanya bukan prioritas, tapi belum ada keberanian bilang tidak. Coba tiga kalimat ini, apa adanya:
+      &ldquo;Minggu ini saya cuma pegang satu hal. Yang lain saya tunda sampai Senin depan.&rdquo;
+      &ldquo;Saya belum bisa janji tanggalnya. Saya kabari Kamis.&rdquo;
+      &ldquo;Yang bisa saya bantu sekarang cuma satu hal kecil.&rdquo;</p>
+  </div>
+  <aside>
+    <span class="mono">Langkah berikutnya</span>
+    <p><b>Jumat sore:</b> cek ulang. <b>Senin pagi:</b> bawa satu keputusan, bukan sembilan.</p>
+    <p class="mono" style="margin-top:2mm; color:#111315">@beyondstrategic</p>
+  </aside>
+</div>
+
+<footer class="sheet-foot">
+  <span><b>Checklist FOKUS</b> &middot; Beyond Strategic</span>
+  <span>atjproud-dev.github.io/fokus/checklist</span>
+</footer>
+
+</body>
+</html>
