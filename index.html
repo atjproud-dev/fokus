@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Beyond Strategic - strategic thinking untuk yang sudah sibuk</title>
-<meta name="description" content="Fokus bukan menambah disiplin, tapi berani kehilangan. Checklist FOKUS lima langkah dan prinsip dari setiap episode Warren Buffett." />
+<meta name="description" content="Fokus bukan menambah disiplin, tapi berani kehilangan. Checklist FOKUS lima langkah dan satu kasus kantor tiap minggu, dibedah sampai ketemu keputusannya." />
 <meta name="theme-color" content="#08090C" />
 <meta property="og:title" content="Beyond Strategic - strategic thinking untuk yang sudah sibuk" />
-<meta property="og:description" content="Satu fokus. Delapan ditolak. Checklist FOKUS dan prinsip dari setiap episode." />
+<meta property="og:description" content="Satu fokus. Delapan ditolak. Checklist FOKUS dan satu kasus kantor tiap minggu." />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADKklEQVR42u2dv2oUURSHv3P3ZjdiQDBaWNhYpDAg2FjY+g4KgvgMPkGItYivEBsFX0B7Lay0SWEnIhJUTJposjNzj8XO4CTE3U1mN9lZfh8sbJplcr7759yZufeAGAO3af1yVHBHhH6NYOv4/uMbN7vh1wPyPMM4uRAPTpH1iMtbpHtPJGAUqxhY6sYr1+luP2I3g9CgQ7jDosNu9p3AMwkYl9z3yVPOnhdAp4GBROaBlP3i0kWXgHEJGIkIGNZAgJMwAlhn8LPiTInubnMiIpmZt05AedGF2uLZ9YAl4HaLe4GX1/7BzLbc3drUEyJwFXgzB43pPvCizFDyNgnIgT9Ar2xN1rLAV2lh1sohqAx4KD9tFFANQdZWAcP+sdSSHuDlZ64EWLMV36lRXWN3XgRUY+prYANYmPGeUA1B72rX32oBVVf+aGYv29ai2rYYGzYEnXP3WMuUZn4uaOVKeMTSPnd3zCxHMJ17fGJme4A4mGwlzHKsTHu9livWZ87630d9N0u4B0Kn4PPbIAGj2CxDl9si51MkeSQ0mGo8wEKAfrjAjx0JGM1agnWIlz/RzzZgv0+ycPKMuZMoeiF149aXTr/A3Vfcfc8HJHfPyu9PB48w9dRMc8AsrPYc41WZtGw2uO+0+u+Wid2lkICxF3hM5cGV0lCtAyRASIAECAmQACEBEiAkQAKEBEiAkAAJEBIgAUIC0DNhwRjPjD0cecbBiNclJYCJvRSc1APOrvVHYKU2pFevzG+b2ddhGwcloFngq8AuA++BJQ7usXgOPBy2cVCT8GQ3inBou5QrC1IaKiRAAoQESICQAAkQEiABQgIkQEiABAgJkAAhARIgAUICJEBIgAQICZAAIQESICRAAoQESICQAAkQEiABQgIkQEiABAhO96yIUJWxcndF6mjMB8GJ0xDwuyxfpRJWjNwx//OktSzjkGHpjruvM9hmnxTm/9bbTAyOKOhNWsCt8iOOL2UylfTU8qd/8kw8dMCEt7Cc7awd1gHHqG8cazV5ra1VqZnNGsdjxbMSsFezJgnNycetQmvu3gWu1WrKi8lNxjtm9m3YiVl/AdSA/wOb+XW6AAAAAElFTkSuQmCC" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -100,7 +100,7 @@
   .site-nav a.out::after { content: "\2197"; margin-left: 6px; color: var(--accent); font-size: 14px; }
 
   /* ---------- hero ---------- */
-  .hero { padding: clamp(56px, 9vw, 120px) 0 clamp(56px, 8vw, 104px); }
+  .hero { padding-block: clamp(56px, 9vw, 120px) clamp(56px, 8vw, 104px); }
   .hero h1 {
     font-family: "Outfit", sans-serif;
     font-weight: 800;
@@ -196,6 +196,8 @@
     font-family: "Outfit", sans-serif; font-size: clamp(1.3rem, 2.4vw, 1.6rem);
     font-weight: 700; letter-spacing: -0.01em; line-height: 1.2;
   }
+  .episodes h3 a { display: inline-block; padding: 10px 0; margin: -10px 0; color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .episodes h3 a:hover { color: var(--accent); }
   .episodes p { color: var(--text-soft); max-width: 60ch; margin-top: var(--s-2); font-size: var(--step-0); }
   @media (min-width: 760px) {
     .episodes li { grid-template-columns: 150px 1fr; }
@@ -327,34 +329,48 @@
         di kertas terpisah, tanpa saling lihat. Keduanya menulis kata yang sama:
         <em>fokus.</em>
       </blockquote>
-      <figcaption>Warren Buffett dan Bill Gates, episode WB-01</figcaption>
+      <figcaption>Warren Buffett dan Bill Gates, dari reel “1 kata rahasia sukses”</figcaption>
     </figure>
   </section>
 
   <section class="band surface" id="episode" aria-labelledby="judul-episode">
     <div class="shell">
       <h2 id="judul-episode">Episode</h2>
-      <p class="intro">Satu prinsip per episode, dari klip aslinya, lalu dipotong jadi hal yang bisa kamu pakai minggu ini.</p>
+      <p class="intro">Tiap minggu satu kasus kantor, dibedah sampai ketemu keputusannya. Baru pertama ke sini? Mulai dari lima ini.</p>
       <ol class="episodes">
         <li>
-          <p class="ep-meta">WB-01<br /><span class="live">Reel, 59 detik</span></p>
+          <p class="ep-meta"><span class="live">Reel, 40 detik</span></p>
           <div>
-            <h3>1 kata rahasia sukses: fokus</h3>
+            <h3><a href="https://www.instagram.com/beyondstrategic/reel/DhKPo8gAHIJ/">Stop bangga cepat di level 3</a></h3>
+            <p>Kerja cepat dan sesuai SOP belum cukup. Nilaimu mulai naik waktu kamu ikut membedah masalahnya.</p>
+          </div>
+        </li>
+        <li>
+          <p class="ep-meta"><span class="live">Reel, 63 detik</span></p>
+          <div>
+            <h3><a href="https://www.instagram.com/beyondstrategic/reel/Dg5Yzo_AMRF/">1 kata rahasia sukses: fokus</a></h3>
             <p>Buffett dan Gates menulis kata yang sama tanpa saling lihat. Kenapa fokus selalu berarti menolak delapan dari sembilan.</p>
           </div>
         </li>
         <li>
-          <p class="ep-meta">WB-02<br /><span class="live">Reel, 62 detik</span></p>
+          <p class="ep-meta"><span class="live">Carousel</span></p>
           <div>
-            <h3>Cara memilih fokusnya, bukan cuma menyaringnya</h3>
-            <p>Dari sembilan yang ada, kenapa yang ini. Pertanyaan yang lebih sulit daripada sekadar daftar prioritas.</p>
+            <h3><a href="https://www.instagram.com/beyondstrategic/p/Dg7P88pkksV/">9 prioritas, nol fokus</a></h3>
+            <p>Lima langkah memilih satu kerjaan minggu ini. Ini versi geser dari checklist di bawah.</p>
           </div>
         </li>
         <li>
-          <p class="ep-meta">WB-03<br /><span class="live">Carousel, 8 slide</span></p>
+          <p class="ep-meta"><span class="live">Reel, 84 detik</span></p>
           <div>
-            <h3>Investasi terbaik: diri sendiri</h3>
-            <p>Buffett menyebut aset yang tidak bisa diambil siapa pun. Bukan saham. Komunikasi, pikiran, dan tubuh.</p>
+            <h3><a href="https://www.instagram.com/beyondstrategic/reel/DhikUgBgXzE/">Atasan motong di slide 3: “Jadi intinya apa?”</a></h3>
+            <p>Kasus kantor (contoh ilustrasi): 15 grafik, kesimpulannya baru muncul di slide 14. Urutannya dibalik, jawabannya duluan.</p>
+          </div>
+        </li>
+        <li>
+          <p class="ep-meta"><span class="live">Reel, 47 detik</span></p>
+          <div>
+            <h3><a href="https://www.instagram.com/beyondstrategic/reel/DhCU3cZg2Y8/">Bukan saham. Diri kamu.</a></h3>
+            <p>Buffett ditanya investasi terbaik, dan jawabannya satu pikiran dan satu tubuh yang kamu punya.</p>
           </div>
         </li>
       </ol>
@@ -405,7 +421,7 @@
   <section class="band" id="prinsip" aria-labelledby="judul-prinsip">
     <div class="shell">
       <h2 id="judul-prinsip">Investasi terbaik: diri sendiri</h2>
-      <p class="intro">Dari episode WB-03. Semua kutipan di bawah diambil dari footage wawancara Buffett yang sama, dengan timestamp aslinya.</p>
+      <p class="intro">Dari reel “Bukan saham. Diri kamu.” Semua kutipan di bawah diambil dari footage wawancara Buffett yang sama, dengan timestamp aslinya.</p>
       <div class="principle" style="margin-top: var(--s-8)">
         <div class="quote-stack">
           <figure>
@@ -441,7 +457,7 @@
     <div class="shell follow-box">
       <div>
         <h2 id="judul-ikuti">Satu fokus. Tiap minggu.</h2>
-        <p>Episode baru, checklist, dan satu prinsip yang bisa langsung dipakai. Semuanya diposting di Instagram.</p>
+        <p>Satu kasus kantor tiap minggu, dibedah sampai ketemu keputusannya. Semuanya diposting di Instagram.</p>
       </div>
       <a class="btn" href="https://instagram.com/beyondstrategic" rel="me">Ikuti @beyondstrategic</a>
     </div>
