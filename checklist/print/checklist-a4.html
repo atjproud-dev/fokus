@@ -5,7 +5,7 @@
 <title>Checklist FOKUS - Beyond Strategic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Outfit:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   @page { size: A4; margin: 0; }
   :root {
@@ -37,14 +37,18 @@
   }
   .brand { display: flex; align-items: center; gap: 2.4mm; }
   .brand .mark {
-    width: 4.6mm; height: 4.6mm; background: var(--accent);
-    box-shadow: inset 0 0 0 1.1mm #fff;
+    width: 8.4mm; height: 8.4mm; border-radius: 2.35mm; background: var(--accent);
+    position: relative; flex: none;
   }
-  .brand span {
-    font-family: "JetBrains Mono", monospace; font-size: 8.2pt; font-weight: 600;
-    letter-spacing: .18em;
+  .brand .mark::after {
+    content: ""; position: absolute; inset: 2mm; border-radius: 1.27mm;
+    border: .74mm solid #fff; border-bottom-color: transparent; transform: rotate(45deg);
   }
-  .brand small { display: block; font-size: 6.6pt; letter-spacing: .14em; color: var(--muted); font-weight: 400; margin-top: .8mm; }
+  .brand .word {
+    font-family: "Inter", sans-serif; font-size: 12.5pt; font-weight: 800;
+    letter-spacing: -.02em; line-height: 1.1;
+  }
+  .brand small { display: block; font-family: "JetBrains Mono", monospace; font-size: 6.6pt; letter-spacing: .14em; color: var(--muted); font-weight: 400; margin-top: .8mm; }
   .kicker { text-align: right; font-family: "JetBrains Mono", monospace; font-size: 7.4pt; letter-spacing: .16em; color: var(--muted); }
   .kicker b { display: block; color: var(--ink); font-size: 8.2pt; letter-spacing: .12em; }
 
@@ -150,7 +154,7 @@
 <header class="sheet-head">
   <div class="brand">
     <span class="mark"></span>
-    <span>BEYOND STRATEGIC
+    <span class="word">beyond strategic
       <small>STRATEGIC THINKING UNTUK YANG SUDAH SIBUK</small>
     </span>
   </div>
